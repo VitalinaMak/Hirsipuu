@@ -104,7 +104,7 @@ function tarkista(kirjain) {
       if (players == 2) {
         setTimeout(() => {
         alert("peli on loppu!")
-        window.location.href = 'Aloitus.html';
+        window.location.href = 'index.html';
       }, 400)
       }
     }
@@ -123,7 +123,7 @@ function tarkista(kirjain) {
     if (!(oikea.includes("?"))) {
       alert("Sinä voitit!");
       setTimeout(() => {
-        window.location.href = 'Aloitus.html';
+        window.location.href = 'index.html';
       }, 400)
     }
   }, 200)
