@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hirsipuu. Aloitus</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+
+<body>
+
+    <div class="levels"></div>
+
+    <div classs="headder">
+        <h1 id="mainMenuHeadder">Hirsipuu</h1>
+    </div>
+
+    <div class="menu">
+        <hr>
+        <ul>
+            <li class="mainMenu" onclick="fromFile()"><a href="Hirsipuu.html?players=1">1 pelaaja</a></li>
+            <li class="mainMenu" id="kaksiPelaaja" onclick="revealTheForm()"><a>2 pelaajaa</a></li>
+        </ul>
+    </div>
+
+    <div id="josKaksiPelaaja">
+        <p id="ilmoitus">ARVAAJA ÄLÄ KATSO!</p>
+        <p id="teksti">Sanan valitsijalle: kirjoita valittu sanan</p>
+        <form>
+            <label for="valitsetuSana" id="labeli">Kirjoita täällä:</label><br>
+            <input type="text" id="valitsetuSana" name="valitsetuSana"><br>
+            <p id="formInput" onclick="gettingWord()">Lähetä</p>
+        </form>
+    </div>
+    </div>
+
+
+    <script src="Koodi.js"></script>
+</body>
+
+</html>
